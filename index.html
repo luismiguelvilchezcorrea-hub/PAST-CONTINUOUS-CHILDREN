@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WORD RUSH! | Past Continuous Challenge</title>
+<style>
+:root{--ink:#10224d;--blue:#1259f5;--cyan:#00d5e9;--mint:#00cda5;--yellow:#ffcd38;--pink:#ff4c9d;--white:#fff;--red:#e62d59}*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 5%,#7af6e8 0,transparent 30%),radial-gradient(circle at 90% 15%,#f59af7 0,transparent 30%),linear-gradient(135deg,#1559e9,#7339d6 55%,#0db5dc);padding:18px}.app{max-width:1150px;margin:auto;background:#ffffffed;border:4px solid #fff;border-radius:28px;box-shadow:0 20px 55px #101b5470;overflow:hidden}.header{background:linear-gradient(100deg,#092d8d,#095edb 50%,#00b8d6);padding:24px 30px;color:white;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.logo{font-size:clamp(29px,5vw,52px);font-weight:1000;letter-spacing:-2px;line-height:1}.logo span{color:var(--yellow);text-shadow:3px 3px 0 #ef4c8b}.sub{font-size:14px;letter-spacing:1px;margin-top:8px;font-weight:700}.scoreboard{display:flex;gap:10px;flex-wrap:wrap}.stat{background:#ffffff25;border:2px solid #ffffff65;border-radius:15px;padding:10px 16px;text-align:center;min-width:95px}.stat strong{display:block;font-size:23px}.stat small{font-size:11px;font-weight:700;letter-spacing:1px}.content{padding:22px 28px 30px}.progress{height:13px;background:#e3e8fc;border-radius:30px;overflow:hidden}.progress div{height:100%;background:linear-gradient(90deg,var(--mint),var(--cyan),var(--yellow));width:0;transition:width .35s}.topline{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0;font-size:14px;font-weight:800}.pill{background:#dff8ff;border:2px solid #73d9ed;border-radius:50px;padding:8px 14px}.heading{text-align:center;margin:8px 0 4px;font-size:clamp(27px,4vw,42px)}.instruction{text-align:center;margin:0 0 14px;color:#4d5b7b;font-size:16px}.situation{background:#fff2bd;border-left:6px solid var(--yellow);border-radius:12px;padding:12px 16px;font-weight:700;margin:0 auto 14px;max-width:820px;text-align:center}.timer{margin:0 auto 12px;width:78px;height:78px;border:6px solid var(--cyan);border-radius:50%;background:#0d2765;color:white;display:grid;place-items:center;font-size:32px;font-weight:900;box-shadow:0 5px 0 #09a9b9}.timer.low{border-color:var(--pink);animation:pulse .6s infinite alternate}@keyframes pulse{to{transform:scale(1.07)}}.sentence{min-height:78px;border:3px dashed #86a7e8;background:#f4f8ff;border-radius:18px;padding:13px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px;margin-bottom:14px}.placeholder{color:#7280a4}.placed{background:#e1f8f2;border:2px solid var(--mint);color:#075c55;border-radius:12px;padding:10px 13px;font-size:18px;font-weight:800;cursor:pointer}.arena{height:300px;position:relative;overflow:hidden;background:linear-gradient(150deg,#101b4a,#153b91 60%,#362175);border-radius:22px;border:4px solid #203ca3;box-shadow:inset 0 0 40px #050e4c88}.arena:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:38px 38px;pointer-events:none}.word{position:absolute;background:#fff;color:#10224d;border:3px solid #fff;border-radius:13px;padding:10px 14px;font-size:clamp(15px,2.2vw,21px);font-weight:900;box-shadow:0 6px 0 #00bfc4;cursor:pointer;white-space:nowrap;transition:background .15s,transform .15s;will-change:left,top}.word:hover,.word:focus-visible{background:#ffed9e;transform:scale(1.08)}.controls{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:17px 0 0}.btn{border:0;border-radius:14px;padding:14px 19px;font-size:15px;font-weight:900;cursor:pointer;box-shadow:0 5px 0 #172e6860}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #172e6860}.btn:disabled{opacity:.48;cursor:not-allowed}.clear{background:#e5ebf5;color:#223b67}.check{background:var(--mint);color:#052b2b}.show{background:#f7d6ff;color:#562475}.next{background:var(--yellow);color:#29204b}.sound{background:#d6edff;color:#0a3e8a}.feedback{min-height:45px;text-align:center;padding:12px;font-weight:900;font-size:18px}.feedback.good{color:#00846b}.feedback.bad{color:#c52b58}.footer{text-align:center;color:#50607c;font-size:12px;margin-top:16px}.overlay{position:fixed;inset:0;background:#07194cce;display:flex;justify-content:center;align-items:center;padding:18px;z-index:9}.modal{width:min(720px,100%);background:#fff;border-radius:25px;padding:30px;box-shadow:0 15px 50px #0008;text-align:center;border:6px solid var(--yellow)}.modal h1{font-size:clamp(38px,7vw,66px);margin:5px;color:#1559d8;line-height:1}.modal h1 span{color:#fa4492}.modal h2{margin:15px 0;color:#1b3163}.modal ol{text-align:left;max-width:510px;margin:12px auto 24px;font-size:18px;line-height:1.75}.start{background:linear-gradient(90deg,var(--yellow),#ff8e37);font-size:23px;padding:16px 34px}.hidden{display:none!important}@media(max-width:650px){body{padding:6px}.app{border-radius:15px}.header{padding:18px}.content{padding:15px}.arena{height:280px}.word{padding:8px 9px}.modal{padding:20px}.modal ol{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.arena{height:auto;min-height:185px;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:12px;padding:16px}.word{position:static}.timer.low{animation:none}.progress div,.word{transition:none}}
+:focus-visible{outline:3px solid #ffcd38;outline-offset:4px}
+</style></head><body>
+<div class="app"><header class="header"><div><div class="logo">WORD <span>RUSH!</span> ⚡</div><div class="sub">PAST CONTINUOUS · A1</div></div><div class="scoreboard"><div class="stat"><strong id="score">0</strong><small>POINTS</small></div><div class="stat"><strong id="streak">0</strong><small>STREAK</small></div><div class="stat"><strong id="round">1/10</strong><small>ROUND</small></div></div></header>
+<main class="content"><div class="progress"><div id="progress"></div></div><div class="topline"><span class="pill">🎯 Build the sentence!</span><span id="status">Ready to play</span></div><h1 class="heading">Click the moving words!</h1><p class="instruction">Put the words in the correct order to make a Past Continuous sentence.</p><div class="situation" id="situation"></div><div class="timer" id="timer">25</div><div class="sentence" id="sentence"><span class="placeholder">Your sentence will appear here...</span></div><div class="arena" id="arena" aria-label="Moving word tiles"></div><div class="controls"><button class="btn clear" id="clear">↺ Clear</button><button class="btn check" id="check">✓ Check Answer</button><button class="btn show" id="show">👁 Show Answer</button><button class="btn sound" id="speak">🔊 Listen</button><button class="btn next hidden" id="next">Next</button></div><div id="feedback" class="feedback" aria-live="polite"></div></main></div>
+<div class="overlay" id="intro"><div class="modal"><h1>WORD <span>RUSH!</span> ⚡</h1><h2>Past Continuous Challenge</h2><ol><li>Click the <b>moving words</b> in the correct order.</li><li>Press <b>Check Answer</b> to check your sentence.</li><li>Try again if it's incorrect.</li><li>Earn points and complete the challenge!</li></ol><button class="btn start" id="start">▶ LET'S PLAY!</button></div></div>
+<div class="overlay hidden" id="finish"><div class="modal"><h1>GREAT JOB! 🏆</h1><h2 id="finalscore"></h2><p>You completed the Past Continuous Challenge!</p><button class="btn start" id="restart">↻ PLAY AGAIN</button></div></div>
+<script>
+'use strict';
+const data = [
+  {"a":"I was reading a book.","hint":"Affirmative · Reading","w":["I","was","reading","a","book."]},
+  {"a":"You were drawing a cat.","hint":"Affirmative · Drawing","w":["You","were","drawing","a","cat."]},
+  {"a":"He was cooking dinner.","hint":"Affirmative · Cooking","w":["He","was","cooking","dinner."]},
+  {"a":"It was raining last night.","hint":"Affirmative · The weather","w":["It","was","raining","last","night."]},
+  {"a":"She wasn’t watching TV.","hint":"Negative · Watching TV","w":["She","wasn’t","watching","TV."]},
+  {"a":"We weren’t playing soccer.","hint":"Negative · Playing soccer","w":["We","weren’t","playing","soccer."]},
+  {"a":"They weren’t studying English.","hint":"Negative · Studying","w":["They","weren’t","studying","English."]},
+  {"a":"Was he sleeping at noon?","hint":"Question · Sleeping","w":["Was","he","sleeping","at","noon?"]},
+  {"a":"Were you listening to music?","hint":"Question · Listening to music","w":["Were","you","listening","to","music?"]},
+  {"a":"Were they eating ice cream?","hint":"Question · Eating","w":["Were","they","eating","ice","cream?"]}
+];
+const $=id=>document.getElementById(id);let i=0,score=0,streak=0,chosen=[],used=[],seconds=25,clock=null,done=false;
+function shuffle(a){let r=[...a];for(let j=r.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[r[j],r[k]]=[r[k],r[j]]}return r}
+function stop(){clearInterval(clock);clock=null}function tick(){seconds--; $('timer').textContent=seconds;$('timer').classList.toggle('low',seconds<=8);if(seconds<=0){stop();$('feedback').textContent='⏰ Time is up! You can still finish the sentence.';$('feedback').className='feedback bad'}}
+function startTimer(){stop();clock=setInterval(tick,1000)}
+// Each tile travels independently in a different diagonal direction and bounces off the arena walls.
+const movers = new Map();
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let lastFrame = 0;
+function animateWords(now){
+  const arena=$('arena');
+  const dt=Math.min((now-lastFrame)/1000||0,0.05);lastFrame=now;
+  if(!done && !document.hidden && !reducedMotion.matches){
+    const width=arena.clientWidth,height=arena.clientHeight;
+    movers.forEach(m=>{
+      const maxX=Math.max(0,width-m.el.offsetWidth),maxY=Math.max(0,height-m.el.offsetHeight);
+      m.x+=m.vx*dt;m.y+=m.vy*dt;
+      if(m.x<=0){m.x=0;m.vx=Math.abs(m.vx)}
+      if(m.x>=maxX){m.x=maxX;m.vx=-Math.abs(m.vx)}
+      if(m.y<=0){m.y=0;m.vy=Math.abs(m.vy)}
+      if(m.y>=maxY){m.y=maxY;m.vy=-Math.abs(m.vy)}
+      m.el.style.left=m.x+'px';m.el.style.top=m.y+'px';
+    });
+  }
+  requestAnimationFrame(animateWords);
+}
+function render(){
+ const sentence=$('sentence');sentence.innerHTML='';
+ if(!chosen.length){const s=document.createElement('span');s.className='placeholder';s.textContent='Your sentence will appear here...';sentence.append(s)}
+ chosen.forEach((id,index)=>{const b=document.createElement('button');b.className='placed';b.textContent=data[i].w[id];b.title='Click to return this word';b.onclick=()=>{if(done)return;chosen.splice(index,1);draw()};sentence.append(b)});
+ const arena=$('arena'),ids=used.filter(id=>!chosen.includes(id));
+ // Retain the location and direction of tiles that are still in play.
+ movers.forEach((m,id)=>{if(!ids.includes(id)){m.el.remove();movers.delete(id)}});
+ const w=arena.clientWidth,h=arena.clientHeight;
+ ids.forEach((id,index)=>{
+   if(movers.has(id))return;
+   const b=document.createElement('button');b.className='word';b.textContent=data[i].w[id];
+   b.onclick=()=>{if(done)return;chosen.push(id);draw()};arena.append(b);
+   const bw=b.offsetWidth,bh=b.offsetHeight;
+   const col=index%3,row=Math.floor(index/3);
+   const x=Math.min(Math.max(8,(col+.2)*w/3),Math.max(0,w-bw-4));
+   const y=Math.min(Math.max(8,(row+.2)*h/3),Math.max(0,h-bh-4));
+   const angle=(index*2.39996+.45),speed=58+(index%4)*16;
+   movers.set(id,{el:b,x,y,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed});
+   b.style.left=x+'px';b.style.top=y+'px';
+ });
+}
+function draw(){render();$('check').disabled=done;$('clear').disabled=done;$('show').disabled=done;$('next').classList.toggle('hidden',!done)}
+function load(){movers.forEach(m=>m.el.remove());movers.clear();done=false;chosen=[];seconds=25;used=shuffle(data[i].w.map((_,j)=>j));if(used.every((id,index)=>id===index)){used.push(used.shift())}$('situation').textContent=data[i].hint;$('round').textContent=(i+1)+'/'+data.length;$('progress').style.width=(100*i/data.length)+'%';$('timer').textContent=seconds;$('timer').classList.remove('low');$('status').textContent='Choose the correct order';$('feedback').textContent='';$('feedback').className='feedback';draw();startTimer()}
+function check(){if(done)return;const answer=chosen.map(id=>data[i].w[id]).join(' ');if(answer===data[i].a){stop();done=true;streak++;const points=100+seconds*2;score+=points;$('score').textContent=score;$('streak').textContent=streak;$('feedback').textContent='🎉 Correct! +'+points+' points';$('feedback').className='feedback good';$('status').textContent='Excellent!';draw()}else{$('feedback').textContent='Not quite! Check the word order and try again.';$('feedback').className='feedback bad';streak=0;$('streak').textContent=streak}}
+function reveal(){stop();done=true;streak=0;$('streak').textContent=0;chosen=data[i].w.map((_,j)=>j);$('feedback').textContent='Answer: '+data[i].a;$('feedback').className='feedback';$('status').textContent='Answer revealed';draw()}
+function next(){if(i===data.length-1){stop();$('progress').style.width='100%';$('finalscore').textContent='Final score: '+score+' points';$('finish').classList.remove('hidden')}else{i++;load()}}
+$('start').onclick=()=>{$('intro').classList.add('hidden');load()};$('check').onclick=check;$('clear').onclick=()=>{if(done)return;chosen=[];$('feedback').textContent='';draw()};$('show').onclick=reveal;$('next').onclick=next;$('restart').onclick=()=>{i=0;score=0;streak=0;$('score').textContent=0;$('streak').textContent=0;$('finish').classList.add('hidden');load()};requestAnimationFrame(animateWords);$('speak').onclick=()=>{if(!('speechSynthesis' in window)){alert('Speech is not supported in this browser.');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(data[i].a);u.lang='en-GB';u.rate=.82;speechSynthesis.speak(u)};
+</script></body></html>
